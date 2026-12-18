@@ -1,0 +1,53 @@
+[
+  {
+    "firm": "C4D Partners",
+    "thesis": "Impact-focused private equity firm backing early-stage, growing small and medium businesses in emerging markets; its C4D Bharat Shubharambh Fund is India-dedicated and sector-agnostic (fund size INR 375-550 Cr). It invests along three themes: better livelihoods for underserved communities, businesses that solve climate challenges, and gender equity, applying a gender lens to every investment. It looks for purpose-driven companies that can still deliver market-rate financial returns. Cheque size is not stated on the site.",
+    "investor_names": ["C4D"],
+    "source_url": "https://www.c4dpartners.com/about",
+    "fetched_on": "2026-12-18"
+  },
+  {
+    "firm": "Kae Capital",
+    "thesis": "Early-stage venture firm investing in Indian tech startups, usually as the first institutional cheque, from pre-seed to pre-Series A. Its two stated focus areas are AI & intelligent automation and 'Resilient India' (manufacturing, industrial, digital and energy foundations), with a sharpening focus on deeptech. Its portfolio also spans consumer tech and brands, fintech, and manufacturing & industrialisation. Cheque size is not stated on the site.",
+    "investor_names": ["Kae Capital"],
+    "source_url": "https://kae-capital.com/about-us/",
+    "fetched_on": "2026-12-18"
+  },
+  {
+    "firm": "Ascent Capital",
+    "thesis": "India-focused private equity firm providing growth capital (not early-stage venture) to entrepreneur-led Indian companies pursuing leadership in high-growth sectors. It has backed more than 50 companies across Technology, Consumer, Healthcare and Financial Services. It describes itself as entrepreneur-centric, offering strategic and operational support beyond capital. Cheque size is not stated on the site.",
+    "investor_names": ["Ascent Capital"],
+    "source_url": "https://www.ascentcapital.in/about/",
+    "fetched_on": "2026-12-18"
+  },
+  {
+    "firm": "Orios Venture Partners",
+    "thesis": "Venture firm (now branded Orios Capital) backing disruptive 'misfit' founders building category-defining companies since 2014. Its stated themes are AI & automation, deep tech, IP sovereignty, energy transition and the future of consumption; its portfolio categories include climate, consumer and deep tech. The homepage does not state a stage or cheque size.",
+    "investor_names": ["Orios"],
+    "source_url": "https://orios.capital/",
+    "fetched_on": "2026-12-18"
+  },
+  {
+    "firm": "Krystal Venture Studios",
+    "thesis": "",
+    "investor_names": ["Krystal"],
+    "source_url": "https://krystalvs.com/",
+    "fetched_on": "2026-12-18",
+    "note": "Site read, but it has no investment thesis text: the 'Investment Thesis' menu is empty and /about-us/ and /approach/ return 'page not found'. Waiting for Rijul to paste the thesis text."
+  },
+  {
+    "firm": "Indian Venture and Alternate Capital (IVAC)",
+    "thesis": "",
+    "investor_names": ["IVCA"],
+    "source_url": "https://ivca.in/about-us",
+    "fetched_on": "2026-12-18",
+    "note": "The site is IVCA, the Indian Venture and Alternate Capital Association: a not-for-profit industry body for 500+ investor members. It does not say it invests in startups itself, so it has no thesis. Waiting for Rijul to confirm which firm is meant."
+  },
+  {
+    "firm": "3one4 Capital",
+    "thesis": "Bengaluru venture firm offering 'transformative capital for the new Indian economy', partnering with early-stage, mission-oriented companies. Its focus areas are SaaS, consumer internet, fintech, digital health, and enterprise & SMB digitisation, built on the thesis that India is heading to a $10 trillion economy (themes: consumer data generation, consumption evolution, ambient intelligence). It also runs an AI-only fund (Fund V). Cheque size is not stated on the site.",
+    "investor_names": ["3one4"],
+    "source_url": "https://www.3one4capital.com/our-thesis",
+    "fetched_on": "2026-12-18"
+  }
+]

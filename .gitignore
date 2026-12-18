@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+
+# Private: Claude Code instructions and local tool config
+CLAUDE.md
+.claude/

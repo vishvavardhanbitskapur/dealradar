@@ -1,0 +1,9 @@
+# One article URL per line. Weekly roundups work best (a whole week of deals per article).
+# Add each new week's roundup here and re-run: duplicates are skipped automatically.
+https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/
+https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/
+https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/
+https://inc42.com/buzz/from-dreamteam-to-boba-bhai-indian-startups-raised-over-291-mn-this-week/
+https://inc42.com/buzz/from-greenjoules-to-misteo-indian-startups-raised-over-25-mn-this-week/
+https://inc42.com/buzz/from-giva-to-eloelo-group-indian-startups-raised-255-mn-this-week/
+https://inc42.com/buzz/from-to-cent-to-matiks-indian-startups-raised-over-132-mn-this-week/
